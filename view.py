@@ -29,7 +29,6 @@ class RowView(BaseView):
         elif max(used_vals[1:]) > 1:  # any idx 1-9 > 1
             ret_status = Status.REJECT
 
-        print(f"row {self.row} status: {str(ret_status)} vals: {str(used_vals)}")
         return ret_status
 
     def update_used_values(self, val):
